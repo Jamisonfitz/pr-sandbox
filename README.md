@@ -1,2 +1,3 @@
-# gh-achievements
-scratch repo for GitHub achievement badges
+# pr-sandbox
+
+Personal sandbox for testing PR workflows. Archived.
